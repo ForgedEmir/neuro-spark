@@ -1,8 +1,12 @@
+![Neuro Spark](.github/assets/banner.png)
+
+# Neuro Spark
+
+Pipeline PySpark de traitement d’EEG et de classification de l’imagerie motrice, avec 109 participants et suivi des expériences via MLflow et DVC.
+
+![Langage Python](https://img.shields.io/badge/Langage-Python-334155?style=flat-square) [![Licence MIT](https://img.shields.io/badge/Licence-MIT-64748b?style=flat-square)](LICENSE) ![Statut Projet ML](https://img.shields.io/badge/Statut-Projet%20ML-1e40af?style=flat-square)
+
 <div align="center">
-
-![NeuroSpark](assets/hero.png)
-
-# NeuroSpark ⚡
 
 ### Distributed EEG Motor Imagery Pipeline
 
